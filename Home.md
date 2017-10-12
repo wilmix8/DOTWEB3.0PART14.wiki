@@ -1,10 +1,9 @@
 Welcome to the JWEB14.0 wiki!
 =============================
 
+JWEB14.0 is invented by wilmix jemin j in JDollar(JWEB)
 
-JWEB14.0  is  also  called  as  JDollarPart14  and  it  is  invented  by  wilmix  jemin  j  in JDollar(JWEB)
-
-at  year  2017.
+at year 2017.
 
 
 JWEB14.0   has    4 modules  which  are
